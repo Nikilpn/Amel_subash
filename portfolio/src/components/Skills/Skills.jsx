@@ -10,6 +10,7 @@ function Skills() {
   const [sect2Ref, sect2Class] = useScrollReveal("up", 200);
   const [sect3Ref, sect3Class] = useScrollReveal("up", 300);
   const [sect4Ref, sect4Class] = useScrollReveal("up", 400);
+  const [sect5Ref, sect5Class] = useScrollReveal("up", 500);
 
   return (
     <section id="skills" className="skills" ref={secRef}>
@@ -47,7 +48,16 @@ function Skills() {
             </div>
           </div>
 
-          <div className={`skills-section languages-section ${sect4Class}`} ref={sect4Ref}>
+          <div className={`skills-section ${sect4Class}`} ref={sect4Ref}>
+            <h3>Programming</h3>
+            <div className="skills-grid">
+              {skillsData.programming.map((skill, index) => (
+                <div className="skill-card" key={index}>{skill}</div>
+              ))}
+            </div>
+          </div>
+
+          <div className={`skills-section languages-section ${sect5Class}`} ref={sect5Ref}>
             <h3>Languages</h3>
             <div className="languages-grid">
               {skillsData.languages.map((lang, index) => (

@@ -26,10 +26,10 @@ function About() {
           </p>
 
           <p className={p2Class} ref={p2Ref}>
-            Currently working as a <strong>BIM Modeler</strong> at Prompt Engineering Consulting Services,
-            Thrissur, Kerala, with expertise in Autodesk Revit, Navisworks Manage, AutoCAD, and BIM 360.
-            I have GCC project experience and am well-versed in Dubai Building Codes, BIM Standards, and
-            BIM Workflows including BIM Execution Plans, MIDP & TIDP.
+            Currently working as a <strong>BIM MEP Modeler & Coordinator</strong> at Prompt Engineering Consulting Services,
+            Thrissur, Kerala, with expertise in Autodesk Revit, Navisworks Manage, AutoCAD, McQuay Duct Sizer,
+            Bluebeam, BIM 360, and ACC. I have GCC project experience and am well-versed in Dubai Building Codes,
+            Dubai Civil Defense, BIM Standards, and BIM Workflows including BIM Execution Plans, MIDP & TIDP.
           </p>
 
           <div className="about-highlights">

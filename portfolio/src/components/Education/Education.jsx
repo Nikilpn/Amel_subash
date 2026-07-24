@@ -18,7 +18,7 @@ function Education() {
           <div className={`education-card ${card1Class}`} ref={card1Ref}>
             <div className="education-header">
               <h3>Advanced Training in BIM – MEP</h3>
-              <span className="education-date">Oct 2024 – Nov 2024</span>
+              <span className="education-date">Oct 2023 – Dec 2023</span>
             </div>
             <p className="education-institution">Intellect BIM Training Center, Kochi</p>
             <p className="education-courses">

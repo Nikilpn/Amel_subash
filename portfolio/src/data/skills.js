@@ -30,6 +30,10 @@ export const skillsData = {
     "Leadership",
     "Teamwork"
   ],
+  programming: [
+    "Basic Python",
+    "Basic C++"
+  ],
   languages: [
     { name: "Malayalam", level: "Native" },
     { name: "English", level: "Fluent" },
